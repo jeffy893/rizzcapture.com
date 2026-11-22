@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://username.github.io/rizzcapture.com/sitemap.xml
+Sitemap: https://rizzcapture.com/sitemap.xml
